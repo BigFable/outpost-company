@@ -1,6 +1,6 @@
 # Roadmap
 
-*Updated 2026-12-07 (weekly brief `reports/2026-12-07-weekly.md`). Status values: done, in progress, next, later. Decisions live in `DECISIONS.md`; the four-week plan is `docs/plan-next-4-weeks.md`.*
+*Updated 2026-12-14 (weekly brief `reports/2026-12-14-weekly.md`). Status values: done, in progress, next, later. Decisions live in `DECISIONS.md`; the four-week plan is `docs/plan-next-4-weeks.md`.*
 
 ## Done
 | Date | Milestone | Notes |
@@ -32,13 +32,13 @@
 ## In progress
 | Work | Where | Status | Notes |
 | --- | --- | --- | --- |
-| Round 7b: UI slice 3a (Warehouse icons, renames, tier colors, Almanac/Settings), achievements rework (63), simpler lots + AFK lot always for sale, rising crew wages (15% step, 60% cap) | `integrate/round7b` | Blocked | Tests pass; 21 of 72 timings off the baseline; needs balance sign-off, new baseline and QA save check before merge. No commits since 2026-10-28 (40 days); waits on the owner's finish-or-park call (asked 2026-11-30 and 2026-12-07). Recommendation: park now, reopen when there is a session |
-| Playtest round 3 (on phones too) | main | At risk | Phone build untested on a real phone; no file sent; no player feedback since round 2 (about six weeks). Recommendation: send main now |
-| Steam spike (achievements, cloud save, Win/Mac/Deck) | `docs/steam/spike-test-plan.md` | Blocked | Waiting on the owner to run the test (gate G1); blocked since 2026-10-25 (43 days) |
-| Store-page plan | `docs/launch/` | Waiting on owner | Nothing goes public without the owner; drop RuneScape comparisons (Melvor 2 now carries the name); 2026-11-30 store-page call date passed without a call; Melvor Idle 2 (EA since 2026-11-17, $14.99) roadmap to 1.0 has no runs, so the run angle is still free; nothing public during the crowded Dec 16-17 launches and Winter Sale. Recommendation: draft now, private until the owner approves |
+| Round 7b: UI slice 3a (Warehouse icons, renames, tier colors, Almanac/Settings), achievements rework (63), simpler lots + AFK lot always for sale, rising crew wages (15% step, 60% cap) | `integrate/round7b` | Blocked | Tests pass; 21 of 72 timings off the baseline; needs balance sign-off, new baseline and QA save check before merge. No commits since 2026-10-28 (47 days); waits on the owner's finish-or-park call (asked 2026-11-30, 2026-12-07 and 2026-12-14). Recommendation: park now, reopen when there is a session |
+| Playtest round 3 (on phones too) | main | At risk | Phone build untested on a real phone; no file sent; no player feedback since round 2 (about seven weeks). Recommendation: send main now |
+| Steam spike (achievements, cloud save, Win/Mac/Deck) | `docs/steam/spike-test-plan.md` | Blocked | Waiting on the owner to run the test (gate G1); blocked since 2026-10-25 (50 days) |
+| Store-page plan | `docs/launch/` | At risk | Waiting on the owner. Feb 2027 Next Fest cancelled (market watch 2026-12-11), so June is the only spring slot and more crowded; aim for a page live by about March (registration probably closes 2027-04-25). Nothing goes public without the owner; drop RuneScape comparisons (Melvor 2 now carries the name); 2026-11-30 store-page call date passed without a call; Melvor Idle 2 (EA since 2026-11-17, $14.99) roadmap to 1.0 has no runs, so the run angle is still free; nothing public during the crowded Dec 16-17 launches and Winter Sale. Recommendation: draft now, private until the owner approves |
 
 ## Next
-1. Fix `npm install` so tests run in a fresh setup (failed 2026-11-23, 2026-11-30 and 2026-12-07).
+1. Fix `npm install` so tests run in a fresh setup (failed 2026-11-23, 2026-11-30, 2026-12-07 and 2026-12-14).
 2. Owner's round 7b call (merge or park); real-phone check; itch.io file for playtest round 3.
 3. Steam spike result and the owner's Steam fee call (G1).
 4. UI rework slice 3b: Shop screen with the perk shop.
@@ -48,7 +48,7 @@
 ## Later
 - Species slice 3 (hardwoods, giant cloudwood); Sawmill finds, special orders and later mill structures.
 - Fishing camp (third camp, 9 skills in 1.0); Raising, Surveying, then the rest.
-- Vertical slice, fun check (G3), public demo, Next Fest (June 2027, needs 2,000 wishlists), Early Access about Sep 2027 at $7.99, 1.0 about Mar 2028 at $9.99, three-year update cycle. Details in `docs/service-plan.md`.
+- Vertical slice, fun check (G3), public demo, Next Fest (June 14-21 2027, the only spring slot now; needs 2,000 wishlists), Early Access about Sep 2027 at $7.99, 1.0 about Mar 2028 at $9.99, three-year update cycle. Details in `docs/service-plan.md`.
 
 ## Open balance misses
 Last recorded baseline (6 seeds, 3 runs, 8 h), after the 2026-10-24 fixes:
