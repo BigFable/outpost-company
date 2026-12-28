@@ -1,6 +1,6 @@
 # Roadmap
 
-*Updated 2026-12-21 (weekly brief `reports/2026-12-21-weekly.md`). Status values: done, in progress, next, later. Decisions live in `DECISIONS.md`; the four-week plan is `docs/plan-next-4-weeks.md`.*
+*Updated 2026-12-28 (weekly brief `reports/2026-12-28-weekly.md`). Status values: done, in progress, next, later. Decisions live in `DECISIONS.md`; the four-week plan is `docs/plan-next-4-weeks.md`.*
 
 ## Done
 | Date | Milestone | Notes |
@@ -32,13 +32,13 @@
 ## In progress
 | Work | Where | Status | Notes |
 | --- | --- | --- | --- |
-| Round 7b: UI slice 3a (Warehouse icons, renames, tier colors, Almanac/Settings), achievements rework (63), simpler lots + AFK lot always for sale, rising crew wages (15% step, 60% cap) | `integrate/round7b` | Blocked | Tests pass; 21 of 72 timings off the baseline; needs balance sign-off, new baseline and QA save check before merge. No commits since 2026-10-28 (54 days); waits on the owner's finish-or-park call (asked 2026-11-30, 2026-12-07, 2026-12-14 and 2026-12-21). Recommendation: park now, reopen when there is a session |
-| Playtest round 3 (on phones too) | main | At risk | Phone build untested on a real phone; no file sent; no player feedback since round 2 (about eight weeks). Recommendation: send main now |
-| Steam spike (achievements, cloud save, Win/Mac/Deck) | `docs/steam/spike-test-plan.md` | Blocked | Waiting on the owner to run the test (gate G1); blocked since 2026-10-25 (57 days) |
-| Store-page plan | `docs/launch/` | At risk | Waiting on the owner. Feb 2027 Next Fest cancelled (market watch 2026-12-11), so June is the only spring slot and more crowded; aim for a page live by about March. Valve confirmed (market watch 2026-12-18): registration closes 2027-04-25, page and demo in by 2027-05-10, game must launch after 2027-06-21; one Next Fest per game, next is October 2027. Owner to pick June or October (asked 2026-12-21). Nothing goes public without the owner; drop RuneScape comparisons (Melvor 2 now carries the name); 2026-11-30 store-page call date passed without a call; Melvor Idle 2 (EA since 2026-11-17, $14.99) roadmap to 1.0 has no runs, so the run angle is still free; nothing public during the crowded Dec 16-17 launches and Winter Sale. Recommendation: draft now, private until the owner approves |
+| Round 7b: UI slice 3a (Warehouse icons, renames, tier colors, Almanac/Settings), achievements rework (63), simpler lots + AFK lot always for sale, rising crew wages (15% step, 60% cap) | `integrate/round7b` | Blocked | Tests pass; 21 of 72 timings off the baseline; needs balance sign-off, new baseline and QA save check before merge. No commits since 2026-10-28 (61 days); waits on the owner's finish-or-park call (asked 2026-11-30, 2026-12-07, 2026-12-14, 2026-12-21 and 2026-12-28). Recommendation: park now, reopen when there is a session |
+| Playtest round 3 (on phones too) | main | At risk | Phone build untested on a real phone; no file sent; no player feedback since round 2 (about nine weeks). Recommendation: send main now |
+| Steam spike (achievements, cloud save, Win/Mac/Deck) | `docs/steam/spike-test-plan.md` | Blocked | Waiting on the owner to run the test (gate G1); blocked since 2026-10-25 (64 days) |
+| Store-page plan | `docs/launch/` | At risk | Waiting on the owner. Feb 2027 Next Fest cancelled (market watch 2026-12-11), so June is the only spring slot and more crowded; aim for a page live by about March. Valve confirmed (market watch 2026-12-18): registration closes 2027-04-25, page and demo in by 2027-05-10, game must launch after 2027-06-21; one Next Fest per game, next is October 2027. Owner to pick June or October (asked 2026-12-21 and 2026-12-28; recommended by mid-January). Nothing goes public without the owner; drop RuneScape comparisons (Melvor 2 now carries the name); 2026-11-30 store-page call date passed without a call; Melvor Idle 2 (EA since 2026-11-17, $14.99) roadmap to 1.0 has no runs, so the run angle is still free, but a reported 2027 roadmap (market watch 2026-12-25, unverified) adds a new game mode in Q2 that could be run-based; nothing public during the crowded Dec 16-17 launches and Winter Sale. Recommendation: draft now, private until the owner approves |
 
 ## Next
-1. Fix `npm install` so tests run in a fresh setup (failed 2026-11-23, 2026-11-30, 2026-12-07, 2026-12-14 and 2026-12-21).
+1. Fix `npm install` so tests run in a fresh setup (failed 2026-11-23, 2026-11-30, 2026-12-07, 2026-12-14, 2026-12-21 and 2026-12-28).
 2. Owner's round 7b call (merge or park); real-phone check; itch.io file for playtest round 3.
 3. Steam spike result and the owner's Steam fee call (G1).
 4. UI rework slice 3b: Shop screen with the perk shop.
